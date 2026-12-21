@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.lunarperfumariamacapa.com.br/sitemap.xml
+Sitemap: https://lunarperfumariamacapa.com.br/sitemap.xml
